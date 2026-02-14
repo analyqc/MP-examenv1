@@ -1,0 +1,21 @@
+{
+  "name": "challenge-automation",
+  "version": "1.0.0",
+  "description": "Challenge de automatización con Playwright + TypeScript",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:api": "npx playwright test tests/api",
+    "test:web": "npx playwright test tests/web",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "postinstall": "node scripts/create-excel.js"
+  },
+  "devDependencies": {
+    "dotenv": "^16.4.0",
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "xlsx": "^0.18.5"
+  }
+}
